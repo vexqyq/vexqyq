@@ -2,12 +2,7 @@
 
 # vex
 
-Indie developer building software, creative tools, and game projects.
-
-I like turning ideas into useful things and learning by shipping them.
-
-## Focus
-
-- Software and app development
-- Game modding and tooling
-- Exploring new ideas and technologies
+Indie developer building software and creative tools.
+Focused on apps, automation, and game technology.
+I enjoy taking ideas from rough sketch to release.
+Always learning. Always building.
